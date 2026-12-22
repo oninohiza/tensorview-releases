@@ -1,22 +1,27 @@
-# Tensorview desktop releases
+# Tensorview downloads
 
-Tensorview connects a Mac viewer to a Windows PC or another Mac over your network or Tailscale. This repository hosts desktop downloads and a signed update feed.
+**[Get Tensorview and pair your devices](https://oninohiza.github.io/tensorview-releases/)**
 
-## Downloads
+Control a Windows PC or Mac from another PC, a Mac or an Android device. This repository hosts app downloads and the signed desktop update feed.
 
-- [Mac viewer](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Mac-viewer.zip) for Apple Silicon, macOS 14 or newer
-- [Mac host](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Mac-host.zip) for Apple Silicon, macOS 14 or newer
-- [Windows host](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Windows-x64.zip) for x64 Windows with supported NVIDIA hardware
+## Choose a download
+
+- [Windows Setup](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Setup-x64.exe) or [portable ZIP](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Windows-x64.zip) includes Host and the new Viewer preview. Windows x64 is required. Viewer needs Media Foundation and a build 2 or newer host. Hosting on Windows requires supported NVIDIA NVENC hardware.
+- [Mac Viewer](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Mac-viewer.zip) and [Mac Host](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Mac-host.zip) for Apple silicon and macOS 14 or newer.
+- [Android Viewer APK](https://github.com/oninohiza/tensorview-releases/releases/latest/download/Tensorview-Android.apk) for ARM64 devices on Android 10 or newer.
 - [Release notes and checksums](https://github.com/oninohiza/tensorview-releases/releases/latest)
 
-These are early builds. The Mac apps use a local signing identity and are not notarized. The Windows executable has no Authenticode signature. Your operating system may decline to open them. Only install software from a source you trust.
+These are early builds. Mac apps are locally signed and lack Apple notarization. Windows apps lack Authenticode signatures. Your operating system may block installation. Follow your organization's software policy.
 
-## Getting started
+## Connect two PCs
 
-Install the host on the computer you want to reach. Run the viewer on your Mac and choose the host's pairing key. Transfer that key privately. Anyone with the key can control the host. Never include keys in public issues, screenshots or release files.
+1. Install Tensorview on both PCs. Keep them on the same private network or connect them through Tailscale.
+2. On the remote PC open **Tensorview Host** from Start. Choose **Pair a device…** for the address and location of your private pairing.key. Keep Host running.
+3. Transfer the key privately to your own viewing PC. Open **Tensorview Viewer**, enter the host’s IPv4 address, choose **Open key file…** and select **Connect**.
+4. Use the Viewer menu to select a screen or sound device, transfer files or opt into clipboard sharing. To stop sharing the PC, use **Quit Tensorview** on the Host.
 
-In the viewer's **Session** menu, **Transfer Files…** exchanges files with the host's Downloads/Tensorview folder. For clipboard sharing, enable **Share Clipboard**, then **Share Files and Images This Session**. Copy something new. Wait until the copy has finished before pasting. Clipboard file transfers support regular files up to 32 MiB combined, with at most 32 files. Both sides keep temporary copies to support pasting.
+Anyone with the key can control the host. Every teammate should pair their own devices. Never put a key, a pairing link or a QR code in a public issue, a group chat or a screenshot.
 
 ## Updates
 
-Build 1 and later check the public release feed on launch and every six hours. Open the Mac viewer's Session menu, the Mac host menu bar item, or the Windows host controls to check or install. Confirm to restart the app. Each app checks the release signature and verifies the download before installation. Keep existing pairing keys when upgrading older installations. Arrange local access before restarting a host that provides your only remote connection.
+Desktop apps check a signed feed on launch and every six hours. Confirm an update to install and restart. Arrange local access before restarting a host that provides your only remote connection. For Android, download the APK and install it over your previous version.

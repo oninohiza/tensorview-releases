@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Download Tensorview for Windows, Mac and Android. Pair your own devices for remote desktop access, audio and file transfers.">
+<title>Tensorview · Downloads and setup</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#191c36;--muted:#525a72;--line:#dadde9;--iris:#5141cb;--wash:#f3f3fc}
+body{margin:0;background:#fbfbfe;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+a{color:var(--iris);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e86846;outline-offset:4px}
+main,header,footer{width:min(1110px,91%);margin:auto}
+header,nav,.brand,.row,footer,.btn,.options{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between}
+header{padding:24px 0}
+.brand,nav a{color:var(--ink);text-decoration:none}
+.brand{font-size:22px;letter-spacing:-.9px;font-weight:760;gap:10px}
+nav{gap:30px;font-size:15px;font-weight:550}
+nav a:hover{color:var(--iris)}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:28px;background:linear-gradient(115deg,#f0f0ff,#e9e9ff 60%,#dfddfe);padding:54px 5%;margin:9px 0 20px}
+.hero article{width:56%}
+.art{position:absolute;z-index:-1;right:1%;width:48%;top:50%;transform:translateY(-50%)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.08}
+h1{font-size:clamp(44px,5.2vw,66px);letter-spacing:-.055em;margin:15px 0 18px}
+h2{font-size:clamp(30px,3vw,39px);letter-spacing:-.042em}
+h3{font-size:22px;letter-spacing:-.035em}
+p,li,footer{color:var(--muted)}
+.hero p{max-width:445px;font-size:18px;margin-bottom:26px}
+.tag{font-size:12px;font-weight:750;color:var(--iris);text-transform:uppercase;letter-spacing:1.55px}
+.btn{width:fit-content;justify-content:center;gap:11px;border-radius:12px;text-decoration:none;background:var(--iris);color:white;font-weight:640;padding:15px 23px;transition:background .16s}
+.btn:hover{background:#3828aa}
+small{display:block;margin-top:13px;font-size:14px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:20px;background:white;padding:25px;display:flex;flex-direction:column;align-items:start}
+.icon{width:25px;height:25px;margin-bottom:18px;fill:currentColor}
+.card p{margin:10px 0 20px;font-size:15px}
+.card a{font-weight:650;text-decoration:none;display:inline-flex;align-items:center;gap:7px;margin-top:auto}
+.card a:hover{text-decoration:underline}
+.down{width:18px;height:18px}
+.notice{margin:20px 0 46px;font-size:14px;line-height:1.65}
+section{scroll-margin-top:24px}
+.setup{border-top:1px solid var(--line);padding:46px 0}
+.setup>p{margin:12px 0 28px}
+.selectors[hidden]{display:none}.selectors{display:flex;flex-wrap:wrap;gap:24px 46px}
+label,.label{display:block;font-size:14px;font-weight:620;margin-bottom:9px}
+.options{gap:4px;padding:5px;background:#e9eaf4;border-radius:13px}
+button{font:inherit;font-size:15px;cursor:pointer;font-weight:570;border:none;border-radius:9px;padding:9px 18px;color:#464e6b;background:transparent}
+button[aria-pressed=true]{color:var(--iris);background:white;box-shadow:0 1px 4px #18154a22}
+button:hover{color:var(--iris)}
+ol{list-style:none;counter-reset:steps;padding:0;margin:30px 0 10px}
+li{counter-increment:steps;position:relative;padding:0 0 25px 54px;max-width:850px;overflow-wrap:anywhere}
+li:before{content:counter(steps);display:grid;place-items:center;position:absolute;left:0;top:0;font-weight:700;width:34px;height:34px;color:var(--iris);background:#e9e8ff;border-radius:50%}
+li strong{color:var(--ink);font-size:18px;display:block;margin-bottom:5px}
+code{color:#333953;font-size:.94em;overflow-wrap:anywhere}
+aside{background:#fff2e9;border-radius:14px;padding:19px 24px;color:#68351f}
+details{border-bottom:1px solid var(--line);padding:19px 0}
+summary{cursor:pointer;font-weight:620;font-size:17px}
+details p{max-width:830px;margin:12px 0 4px}
+footer{font-size:14px;padding:30px 0 46px}
+@media(max-width:850px){
+.hero article{width:60%}.hero p{font-size:16px}.art{width:43%;right:0}.hero{padding:36px 4%}.card{padding:20px}.cards{gap:10px}h3{font-size:19px}.hero small{max-width:340px}
+}
+@media(max-width:690px){
+nav{gap:15px;font-size:14px}nav a:last-child{display:none}.brand{font-size:19px;gap:7px}header{padding:17px 0}
+.hero{padding:28px 6% 4px;border-radius:21px}.hero article{width:100%}.hero p{margin:0 0 19px}.hero small{font-size:13px}
+.art{position:relative;transform:none;width:90%;max-width:305px;margin:6px auto 0;display:block}
+.btn{font-size:15px;padding:14px 12px;width:100%}
+.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:32px auto;column-gap:10px;padding:19px}.icon{grid-row:1/4}
+.card p{margin:6px 0 8px}.card a{grid-column:2}.selectors{gap:17px}button{padding:8px 11px;font-size:14px}
+li{padding-left:43px}.setup{padding:32px 0}.notice{margin-bottom:29px}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="apple" viewBox="0 0 24 24"><path d="M17.6 12.5c0-2.2 1.8-3.7 2.6-4.1-1.5-2.2-3.7-2.4-4.5-2.4-1.9-.1-3.2 1.1-4.1 1.1S9.3 6 7.8 6C5 6 2.4 8.4 2.4 12.4c0 2.8 1.1 5.6 2.6 7.8 1 1.5 2.1 2.9 3.6 2.8 1.4 0 2-1 3.8-1s2.3 1 3.9 1c1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.3-2.7 1.4-2.9-1.7-.7-3.7-2.2-3.7-4.7M16.5.6c-1.1 0-2.6.7-3.5 1.7-.8.9-1.5 2.1-1.4 3.5 1.3.1 2.7-.6 3.5-1.6.8-.9 1.5-2.2 1.4-3.6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header><a class="brand" href="#downloads"><svg width="37" height="37" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#191c36"/><rect x="7" y="9" width="23" height="16" rx="3" stroke="white" stroke-width="2.6" fill="none"/><rect x="19" y="18" width="14" height="12" rx="3" fill="#ff926f" stroke="#191c36" stroke-width="2"/></svg>Tensorview</a><nav><a href="#setup">Setup</a><a href="#help">Help</a><a href="https://github.com/oninohiza/tensorview-releases/releases/latest">Release notes ↗</a></nav></header>
+<main id="downloads">
+<section class="hero">
+<article><span class="tag">Remote desktop &nbsp; / &nbsp; Build 2</span>
+<h1>Get Tensorview</h1>
+<p>Control your computer from another PC, a Mac or an Android device. Stream audio and move files between desktops.</p>
+<a class="btn" href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Setup-x64.exe"><svg width="19" height="19" viewBox="0 0 19 19" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zm10 0h9v9h-9zM0 10h9v9H0zm10 0h9v9h-9z"/></svg>Download for Windows</a>
+<small>Windows x64 · Host + Viewer preview · <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Windows-x64.zip">Portable&nbsp;ZIP</a></small>
+<small>Hosting on Windows requires an NVIDIA GPU with NVENC.</small>
+</article>
+<svg class="art" aria-hidden="true" viewBox="0 0 520 335">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7e74ee"/><stop offset=".49" stop-color="#f9a09e"/><stop offset=".7" stop-color="#ffcd9e"/></linearGradient>
+<linearGradient id="sea" x2=".18" y2="1"><stop stop-color="#eb9fa9"/><stop offset=".4" stop-color="#9079dd"/><stop offset="1" stop-color="#5650bb"/></linearGradient>
+<linearGradient id="rim" x2=".6" y2="1"><stop stop-color="#43496a"/><stop offset="1" stop-color="#141533"/></linearGradient>
+<linearGradient id="silver" x2="0" y2="1"><stop stop-color="#817fad"/><stop offset="1" stop-color="#b5b7da"/></linearGradient>
+<g id="scene">
+<path fill="url(#sky)" d="M0 0h320v190H0z"/>
+<circle cx="202" cy="94" r="38" fill="#fff1c9"/>
+<path fill="#b16fc0" d="M0 88 55 72 120 102 149 97 191 115 234 97 266 92 320 77V130H0"/>
+<path fill="#785abb" d="m0 67 36 11 22 15 43 5 58 20 47 2 50-16 20-15 44-11v48H0"/>
+<path fill="url(#sea)" d="M0 117h320v73H0z"/>
+<path fill="#ffe7c5" d="m171 118 65 1-50 4 35 2-17 2 13 3-29 1 22 3-14 1 7 5-15-6 6-2-18-4 23-2-23-3 17-3z"/>
+<path fill="#4c419d" d="M0 85 33 95 59 111 76 114 108 127 143 131 0 135M320 93l-32 6-20 19-48 13 100 2"/>
+<path fill="#292764" d="m0 112 42 11 26 16 37 9 13 8 63 19 17 15H0m320-76-39 12-19 13-47 12 43 6 62 2"/>
+<path fill="#191c49" d="m0 130 23 9 18 17 30 7 36 27H0m320-2v-52l-39 8-40 19-41 10-19 17h139"/>
+<path d="M90 50q6 0 9 5 4-5 10-5m5-14q4 0 7 3 4-4 7-4" stroke="#59468b" stroke-width="2" fill="none"/>
+</g></defs>
+<ellipse cx="268" cy="294" rx="229" ry="18" fill="#45448b" opacity=".12"/>
+<path d="M185 210h63l9 54h-82z" fill="url(#silver)"/><rect width="140" height="10" x="146" y="262" rx="5" fill="#77799f"/>
+<rect x="32" y="26" width="365" height="216" rx="17" fill="url(#rim)"/>
+<svg x="43" y="37" width="343" height="193" viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice"><use href="#scene"/></svg>
+<rect x="218" y="128" width="258" height="161" rx="13" fill="url(#rim)" stroke="#a4a5cc" stroke-width="2"/>
+<svg x="227" y="138" width="240" height="141" viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice"><use href="#scene"/></svg>
+<path d="M192 282h310q-1 15-18 15H210q-17 0-18-15" fill="url(#silver)"/>
+<path d="M320 282h54q0 6-8 6h-38q-8 0-8-6" fill="#696990"/>
+<rect x="67" y="149" width="80" height="150" rx="14" fill="#1b1a39" stroke="#9598c6" stroke-width="2"/>
+<clipPath id="phone"><rect x="72" y="154" width="70" height="140" rx="10"/></clipPath>
+<g clip-path="url(#phone)"><svg x="72" y="154" width="70" height="140" viewBox="146 0 95 190"><use href="#scene"/></svg></g>
+<rect x="95" y="157" width="24" height="5" rx="3" fill="#1b1a39"/>
+<path d="m330 200 11 36 7-11 14 13 6-7-14-12 12-4z" fill="white" stroke="#1b1a39" stroke-linejoin="round" stroke-width="3"/>
+</svg></section>
+<div class="cards">
+<article class="card"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg><h3>Mac Viewer</h3><p>Control another computer.<br>Apple silicon · macOS 14+</p><a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Mac-viewer.zip">Download Viewer <svg class="down" aria-hidden="true"><use href="#down"/></svg></a></article>
+<article class="card"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg><h3>Mac Host</h3><p>Access this Mac remotely.<br>Apple silicon · macOS 14+</p><a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Mac-host.zip">Download Host <svg class="down" aria-hidden="true"><use href="#down"/></svg></a></article>
+<article class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M.5 18a11.5 11.5 0 0 1 5.8-9.5L4 4.8a.7.7 0 0 1 1.2-.7L7.6 8a12 12 0 0 1 8.8 0l2.4-3.9a.7.7 0 0 1 1.2.7l-2.3 3.7a11.5 11.5 0 0 1 5.8 9.5Z"/><g fill="white"><circle cx="7" cy="13.5" r="1.1"/><circle cx="17" cy="13.5" r="1.1"/></g></svg><h3>Android Viewer</h3><p>Connect from a phone or tablet.<br>64-bit ARM · Android 10+</p><a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Android.apk">Download APK <svg class="down" aria-hidden="true"><use href="#down"/></svg></a></article>
+</div>
+<p class="notice">Early release. Windows apps lack an Authenticode signature. Mac apps are locally signed and haven’t been notarized by Apple. Your device may block installation. Follow your organization’s software policy and check the <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/SHA256SUMS">SHA-256 checksums</a>.</p>
+<section class="setup" id="setup">
+<h2>Pair your devices</h2>
+<p>Choose the two devices you’ll use. Keep both on the same private network or connect them through Tailscale.</p>
+<div class="selectors" hidden>
+<div><span class="label" id="hlabel">Computer to control · Host</span>
+<div class="options" role="group" aria-labelledby="hlabel" id="host"><button aria-pressed="true" value="win">Windows</button><button aria-pressed="false" value="mac">Mac</button></div></div>
+<div><span class="label" id="vlabel">Device in your hands · Viewer</span>
+<div class="options" role="group" aria-labelledby="vlabel" id="viewer"><button aria-pressed="true" value="win">Windows</button><button aria-pressed="false" value="mac">Mac</button><button aria-pressed="false" value="android">Android</button></div></div>
+</div>
+<ol aria-live="polite">
+<li><strong>Start Host on the remote PC</strong>Run Setup, open Tensorview Host from Start and choose Pair a device. Keep Host running. On Mac, open Tensorview Host and grant Screen Recording and Accessibility permissions.</li>
+<li><strong>Transfer the key privately</strong>On Windows, press Win + R and open <code>%APPDATA%\Tensorview</code>. On Mac, use Finder → Go → Go to Folder and enter <code>~/Library/Application Support/Tensorview</code>. Transfer pairing.key to your own viewer.</li>
+<li><strong>Open Viewer</strong>On Windows enter the host’s IPv4 address, choose Open key file and Connect. On a new Mac viewer, select the file at first launch. On Android, copy the key’s contents and tap Paste.</li>
+</ol>
+<aside><b>Keep your pairing key private.</b> Anyone with the key can control the host. Each teammate should set up their own devices. Never put a key or pairing QR code in a group chat, screenshot or website.</aside>
+</section>
+<section id="help"><h2>Help</h2>
+<details><summary>Which app do I need on each computer?</summary><p>Host shares the computer you want to reach. Viewer runs on the device you’re using. For PC-to-PC access, use the same installer on both PCs. Open Host only on the remote PC and Viewer on the other. Viewer needs Windows Media Foundation and a build 2 or newer host. Start with a 1080p display for testing. A PC can run Viewer without an NVIDIA GPU.</p></details>
+<details><summary>Why can’t Viewer find my host?</summary><p>Check that Host is running and awake, both devices can reach each other, and the pairing key belongs to this host. Only one viewer can control a host at a time. Check private network firewall permissions for Tensorview. Away from home, use a private connection such as Tailscale. Keep UDP port 47810 off the public internet.</p></details>
+<details><summary>How do I transfer files or share my clipboard?</summary><p>In Windows Viewer choose Files → Send a file. To receive a file, put it in Downloads/Tensorview on the host, choose Refresh remote files, then open Files again and pick the file. On Mac, use Session → Transfer Files. To share new clipboard copies, choose Clipboard on Windows or turn on Share Clipboard and Share Files and Images This Session on Mac. Wait for the transfer before pasting. Use file transfer for copies over 32 MiB. Android supports text clipboard sharing.</p></details>
+<details><summary>How do I handle administrator prompts or stop sharing?</summary><p>At the Windows PC, open the Host tray icon and choose Enable admin prompts and sign-in only if you trust every paired device and have permission. Approve installation locally. This optional service allows access before sign-in. To stop it permanently, remove the service from Host first. Closing the Host window keeps it running. Use Quit Tensorview to stop sharing and turn off Start with Windows to prevent automatic startup.</p></details>
+<details><summary>How do I update?</summary><p>Desktop apps check a signed release feed. Use Updates in Windows Viewer, the Windows Host controls, the Mac Session menu or the Mac Host menu bar to confirm installation. Keep a way to reach the host locally before restarting it. For Android, download the latest APK here and install it over your existing app.</p></details>
+</section>
+</main>
+<footer>Tensorview · Build 2 <a href="https://github.com/oninohiza/tensorview-releases/releases/latest">All release files ↗</a></footer>
+<script>
+const host=document.querySelector('#host'), viewer=document.querySelector('#viewer');
+const list=document.querySelector('ol');
+const instructions={
+ win:'Run the <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Setup-x64.exe">Windows installer</a> and open <b>Tensorview Host</b> from Start. Choose <b>Pair a device…</b> and note the IPv4 address for your network. Leave the host running. The tray icon near the clock reopens its controls.',
+ mac:'Unzip <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Mac-host.zip">Mac Host</a>, move it to Applications and open it. Grant Screen Recording and Accessibility permissions in System Settings, then reopen Host. Keep it running in the menu bar.',
+};
+const key={
+ win:'Press Win + R on the host and open <code>%APPDATA%\\Tensorview</code>. If you have a portable installation, check beside the host executable for an existing key first.',
+ mac:'In Finder on the host, choose Go → Go to Folder and enter <code>~/Library/Application Support/Tensorview</code>.',
+};
+function update(){
+ const h=host.querySelector('[aria-pressed=true]').value, v=viewer.querySelector('[aria-pressed=true]').value;
+ const mac=h==='mac', qr=mac&&v==='android';
+ const step=(title,copy)=>'<li><strong>'+title+'</strong>'+copy+'</li>';
+ let setup=step(mac?'Start Host on the remote Mac':'Start Host on the remote PC',instructions[h]);
+ if(qr){
+  setup+=step('Show your private QR code','In the Mac Host menu, choose <b>Pair Android Device…</b>. Keep this code visible only to you.');
+ }else{
+  setup+=step('Get the host’s pairing file',key[h]+' Transfer <code>pairing.key</code> privately to your own '+({win:'viewing PC',mac:'viewing Mac',android:'Android device'})[v]+'. Keep it in a protected folder.');
+ }
+ if(v==='win'){
+  setup+=step('Connect from your Windows PC','Run the <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Setup-x64.exe">Windows installer</a> on this PC too. Open <b>Tensorview Viewer</b> from Start. Enter the '+(mac?'Mac’s IPv4 address from its network settings':'address shown by Host')+', choose <b>Open key file…</b>, select the file and click <b>Connect</b>. You’ll need the file again for your next connection.');
+ }else if(v==='mac'){
+  setup+=step('Connect from your Mac','Unzip <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Mac-viewer.zip">Mac Viewer</a>, move Tensorview to Applications and open it. On first launch, select the pairing file. If you also plan to host on this Mac, set up Viewer first. Both apps use the same local key. Keep any existing pairing intact.');
+ }else{
+  setup+=step('Connect from Android','Install the <a href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Android.apk">Android APK</a> if your device policy allows it. '+(qr?'Scan the code with your camera and open the link in Tensorview.':'Open the key file privately on Android. Copy the 64 characters, open Tensorview and tap <b>Paste</b>. Clear the key from your clipboard history afterward.'));
+ }
+ list.innerHTML=setup;
+}
+document.querySelector('.selectors').hidden=false;
+for(const group of [host,viewer])for(const button of group.children){
+ button.addEventListener('click',()=>{
+  for(const b of group.children)b.setAttribute('aria-pressed',String(b===button));
+  update();
+ });
+}
+update();
+</script>
+</body></html>
