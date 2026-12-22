@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 392" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Host and viewer displaying a matching flanged pipe assembly</title>
+<defs>
+  <pattern id="paper" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".8" fill="#ffc0e7" opacity=".22"/>
+  </pattern>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+    <path d="M16 0H0V16" stroke="#ffc0e7" opacity=".13" stroke-width=".8"/>
+  </pattern>
+  <g id="bolt"><circle cy="-41" r="3.8" fill="#161625" stroke="#ffc0e7"/></g>
+  <g id="plate" stroke="#ffc0e7" stroke-width="1.4">
+    <path d="M-9-50A50 50 0 0 0-9 50H0V-50Z" fill="#5c3656"/>
+    <circle r="50" fill="#34253f"/>
+    <circle r="34" stroke-width=".8"/>
+    <circle r="41" stroke-width=".65" stroke-dasharray="7 4" opacity=".7"/>
+    <use href="#bolt"/><use href="#bolt" transform="rotate(45)"/><use href="#bolt" transform="rotate(90)"/>
+    <use href="#bolt" transform="rotate(135)"/><use href="#bolt" transform="rotate(180)"/>
+    <use href="#bolt" transform="rotate(225)"/><use href="#bolt" transform="rotate(270)"/><use href="#bolt" transform="rotate(315)"/>
+    <circle r="26" fill="#171628"/>
+  </g>
+  <g id="desktop" stroke-width="1.2">
+    <rect width="304" height="172" fill="#171628"/>
+    <rect width="304" height="172" fill="url(#grid)" stroke="#956481"/>
+    <path d="M0 14H304M19 14V172" stroke="#956481"/>
+    <g fill="#f98461"><circle cx="8" cy="7" r="2"/><circle cx="15" cy="7" r="2"/><circle cx="22" cy="7" r="2"/></g>
+    <path d="M35 7h43m8 0h19m163 0h27M6 45h8v8H6zM6 76l8-9m-7 0h2m4 9h2M6 90h8m-8 4h8m-8 4h8M6 153h8v8H6z" stroke="#b889a6"/>
+    <path d="m6 24 8 6-4 1-2 4z" fill="#ffc0e7"/>
+    <g transform="translate(157 93) rotate(-16)">
+      <path d="M-118 0H128" stroke="#f98461" stroke-dasharray="8 3 2 3"/>
+      <use href="#plate" transform="translate(-59) scale(.58 1)"/>
+      <path d="M-59-26H16V26H-59A15 26 0 0 1-59-26Z" fill="#402c49" stroke="#ffc0e7"/>
+      <path d="M-59 17H15M-70-14H15M-66 23H15" stroke="#a06c8a" stroke-width=".8"/>
+      <use href="#plate" transform="translate(16) scale(.58 1)"/>
+      <path d="M16-26A15 26 0 0 0 16 26A10 26 0 0 1 16-26" fill="#c76f6a"/>
+      <ellipse cx="47" rx="20" ry="34" stroke="#fb2d74" stroke-width="2.5"/>
+      <ellipse cx="47" rx="16" ry="27" stroke="#fb2d74"/>
+      <use href="#plate" transform="translate(78) scale(.58 1)"/>
+      <path d="M-2 0H112" stroke="#f98461" stroke-dasharray="8 3 2 3"/>
+      <path d="M15-41H78M15 41H78" stroke="#f98461" stroke-dasharray="3 4"/>
+      <path d="M-60-55V-65M16-55V-65M-60-61H16m-71-3-5 3 5 3m66-6 5 3-5 3" stroke="#f98461"/>
+    </g>
+    <path d="M247 70h17l12-12M65 115H43m0-5v11M53 147v13h15m-15 0 8-8" stroke="#f98461"/>
+    <path d="m215 101 30 16-13 3 9 14-6 4-9-15-8 10Z" fill="#fbf3f6" stroke="#171628" stroke-width="2"/>
+  </g>
+</defs>
+<rect x=".6" y=".6" width="618.8" height="390.8" fill="#141423" stroke="#785570"/>
+<rect x="13" y="13" width="594" height="366" fill="url(#paper)" stroke="#563d55"/>
+<path d="M157 1v12M310 1v12M463 1v12M1 132h12m-12 122h12m594-122h12m-12 122h12M157 379v12M310 379v12M463 379v12" stroke="#80546c"/>
+<g stroke="#ffc0e7" stroke-width="1.6">
+  <path d="M170 237h64l6 44h-76Z" fill="#271e34"/>
+  <path d="M164 281h76l27 5v5H137v-5Z" fill="#392841"/>
+  <path d="M137 286h130M170 251h64" stroke-width=".8"/>
+  <rect x="40" y="55" width="324" height="192" rx="9" fill="#241b32"/>
+  <use href="#desktop" x="50" y="65"/>
+  <rect x="330" y="157" width="244" height="148" rx="8" fill="#241b32"/>
+  <use href="#desktop" transform="translate(338 167) scale(.75)"/>
+  <path d="M330 305h244l19 13v5l-8 3H319l-8-3v-5Z" fill="#392841"/>
+  <path d="M311 318h282m-162-7h42l4 5h-50zM340 309h75m74 0h75" stroke-width=".85"/>
+  <circle cx="452" cy="162" r="1.3" fill="#f98461" stroke="none"/>
+</g>
+<g stroke="#f98461" stroke-width="1.4">
+  <path d="M365 107H446Q452 107 452 113V157" stroke-dasharray="4 5"/>
+  <circle cx="364" cy="107" r="4" fill="#f98461"/>
+  <path d="m446 147 6 9 6-9m-61-34 9-6-9-6" fill="#141423"/>
+</g>
+<g font-family="monospace" font-size="14" letter-spacing="1.2" fill="#f98461">
+  <text x="43" y="40">01 / HOST</text>
+  <text x="572" y="141" text-anchor="end">02 / VIEWER</text>
+  <path stroke="#80546c" d="M13 344h594m-155 0v35m-98-35v35"/>
+  <g fill="#ebd0dc" font-size="12.5">
+    <text x="31" y="366">TENSORVIEW • REMOTE DESKTOP</text>
+    <text x="403" y="366" text-anchor="middle">NTS</text>
+    <text x="530" y="366" text-anchor="middle">AT–TV / 02</text>
+  </g>
+</g>
+</svg>
