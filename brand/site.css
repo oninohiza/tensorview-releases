@@ -1,6 +1,5 @@
 /* Local Latin variable fonts from the Analyzer Tensor site. See the adjacent OFL licenses. */
 @font-face{font-family:Fraunces;font-weight:100 900;src:url(fraunces-latin-opsz-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Fraunces;font-weight:100 900;font-style:italic;src:url(fraunces-latin-opsz-italic.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Inter Tight";font-weight:100 900;src:url(inter-tight-latin-wght-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"JetBrains Mono";font-weight:100 800;src:url(jetbrains-mono-latin-wght-normal.woff2) format("woff2");font-display:swap}
 
@@ -22,11 +21,10 @@ a:hover{text-decoration-thickness:2px}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-family:var(--serif);font-weight:360;line-height:1.05;letter-spacing:-.025em}
 h1{font-size:clamp(60px,8.45vw,108px);letter-spacing:-.035em;margin:20px 0 22px;}
-h1 em{margin-left:.055em}
 h2{font-size:clamp(36px,4.5vw,56px)}
 h3{font-size:clamp(25px,2.5vw,32px)}
-em{font-weight:330;color:var(--red)}
-.night em{color:var(--blush)}
+.accent{color:var(--red)}
+.night .accent{color:var(--blush)}
 .night a{color:var(--lavender);text-decoration:none}
 .night a:hover{color:var(--blush)}
 header{border-bottom:1px solid var(--rule-night)}

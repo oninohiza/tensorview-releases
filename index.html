@@ -13,12 +13,12 @@
 <meta property="og:description" content="Download Tensorview for Windows, Mac and Android and pair your devices.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://oninohiza.github.io/tensorview-releases/">
-<meta property="og:image" content="https://oninohiza.github.io/tensorview-releases/brand/share.png">
+<meta property="og:image" content="https://oninohiza.github.io/tensorview-releases/brand/share.png?v=2">
 <meta property="og:image:alt" content="Analyzer Tensor's Tensorview connects a remote workstation to a viewer.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="brand/site.css">
+<link rel="stylesheet" href="brand/site.css?v=2">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -43,7 +43,7 @@
   <div class="wrap hero">
     <article>
       <div class="tag">Remote desktop <span> / </span> Build 02</div>
-      <h1>Tensor<em>view</em></h1>
+      <h1>Tensor<span class="accent">view</span></h1>
       <p>Control your workstation from a PC, Mac or Android device. Stream audio and transfer files between desktops.</p>
       <div class="actions">
         <a class="btn primary" href="https://github.com/oninohiza/tensorview-releases/releases/download/build-2/Tensorview-Setup-x64.exe">
@@ -69,7 +69,7 @@
 <section class="setup wrap" id="setup">
 <div class="eyebrow"><span>02</span> Setup</div>
 <div class="pairing">
-<h2>Pair your <em>devices</em></h2>
+<h2>Pair your <span class="accent">devices</span></h2>
 <p>Choose the two devices you’ll use. Keep both on the same private network or connect them through Tailscale.</p>
 <div class="selectors" hidden>
 <div><span class="label" id="hlabel">Computer to control · Host</span>
@@ -89,7 +89,7 @@
 <div class="wrap">
 <div class="eyebrow"><span>03</span> Help</div>
 <div class="help-grid">
-<h2>Common<br> <em>questions</em></h2>
+<h2>Common<br> <span class="accent">questions</span></h2>
 <div>
 <details><summary>Which app do I need on each computer?</summary><p>Host shares the computer you want to reach. Viewer runs on the device you’re using. For PC-to-PC access, use the same installer on both PCs. Open Host only on the remote PC and Viewer on the other. Viewer needs Windows Media Foundation and a build 2 or newer host. Start with a 1080p display for testing. A PC can run Viewer without an NVIDIA GPU.</p></details>
 <details><summary>Why can’t Viewer find my host?</summary><p>Check that Host is running and awake, both devices can reach each other, and the pairing key belongs to this host. Only one viewer can control a host at a time. Check private network firewall permissions for Tensorview. Away from home, use a private connection such as Tailscale. Keep UDP port 47810 off the public internet.</p></details>
